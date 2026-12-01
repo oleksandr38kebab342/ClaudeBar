@@ -1,0 +1,9 @@
+# Build output (shipped via Releases)
+ClaudeBar.exe
+
+# Windows / editors
+Thumbs.db
+desktop.ini
+.vs/
+*.suo
+*.user
